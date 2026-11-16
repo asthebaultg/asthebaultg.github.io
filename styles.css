@@ -2711,7 +2711,7 @@ em {
 .resource-type{font-size:.75rem;font-weight:700;color:var(--purple)}
 .resource-link,.resource-download{width:max-content;max-width:100%;color:var(--purple);font-size:.86rem;font-weight:700;text-decoration:none}
 .resource-link{margin-top:auto}.resource-download{font-weight:500}.resource-link:hover,.resource-download:hover{text-decoration:underline}
-.footer-professional{text-align:center;padding:0 0 18px;font-size:.68rem;font-style:italic;color:var(--muted);opacity:.75}
+.footer-professional{text-align:center;padding:8px 0 5px;font-size:.73rem;font-style:normal;color:var(--muted);opacity:.9}
 .footer-professional a{color:inherit;text-decoration:none}.footer-professional a:hover{text-decoration:underline}
 @media(max-width:700px){.resource-grid{grid-template-columns:1fr}.resource-card{padding:22px}}
 
@@ -2817,3 +2817,11 @@ em {
 .resource-actions{display:flex;flex-direction:column;align-items:flex-start;gap:13px}
 .resource-actions .resource-link{margin-top:0}
 @media(max-width:700px){.resource-featured-content{grid-template-columns:1fr;gap:18px}}
+
+/* Language information for original French source documents */
+.language-source-note { font-size: .79rem; font-style: italic; color: var(--muted); margin: .65rem 0 0; }
+.language-source-note[hidden] { display:none!important; }
+
+/* Pied de page : le SIRET reste lisible et non italique, avant les inspirations. */
+.site-footer .footer-professional,
+.site-footer .footer-professional a {font-style:normal !important;}

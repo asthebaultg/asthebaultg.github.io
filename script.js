@@ -825,24 +825,196 @@ Object.assign(dictionary, {
   "Un outil de choix guidé accompagné d'un panorama consultable des méthodes, de leurs conditions et de leurs commandes R et Python.": "A guided test selection tool with a searchable overview of methods, their assumptions and R and Python commands.",
   "Aide-mémoire · PDF ↓": "Quick reference · PDF ↓",
   "Panorama détaillé · PDF ↓": "Detailed overview · PDF ↓",
-  "Informations professionnelles": "Business details"
+  "SIRET : 132 687 658 00014": "SIRET: 132 687 658 00014"
 });
 
+// Traductions de la rubrique Ressources : libellés exacts de la version actuelle.
+Object.assign(dictionary, {
+  "Explorer l’outil ↗": "Explore the tool ↗",
+  "Consulter l’aide-mémoire ↗": "View the quick reference ↗",
+  "Télécharger l’aide-mémoire ↓": "Download the quick reference ↓",
+  "Consulter le panorama PDF ↗": "View the detailed PDF ↗",
+  "Télécharger le panorama PDF ↓": "Download the detailed PDF ↓",
+  "Lire le tutoriel ↗": "Read the tutorial ↗",
+  "Ressources": "Resources"
+});
+
+// Compléments vérifiés lors de l’audit bilingue.
+Object.assign(dictionary, {
+  "à propos": "about",
+  "Enseignement · École des Psychologues Praticiens (EPP)": "Teaching · École des Psychologues Praticiens (EPP)",
+  "Portfolio · 2026": "Portfolio · 2026",
+  "🌱 Inclusion": "🌱 Inclusion",
+  "📊 Data": "📊 Data"
+});
+
+// ===== Médiations et tables rondes · novembre 2026 =====
+Object.assign(dictionary, {
+  "Atelier · BM Lyon Part-Dieu · Fresco · octobre 2026": "Workshop · BM Lyon Part-Dieu · Fresco · October 2026",
+  "Intervention au nom de la Fédération française des sciences de la cognition (Fresco), avec Diane Sam-Mine.": "Workshop delivered on behalf of the Fédération française des sciences de la cognition (Fresco), together with Diane Sam-Mine.",
+  "Diane Sam-Mine ↗": "Diane Sam-Mine ↗",
+  "Atelier · Bibliothèque Saint-Rambert · Les Petits Débrouillards · octobre 2026": "Workshop · Saint-Rambert Library · Les Petits Débrouillards · October 2026",
+  "Atelier animé au nom des Petits Débrouillards, avec Solène Roudet.": "Workshop delivered on behalf of Les Petits Débrouillards, together with Solène Roudet.",
+  "Atelier animé avec Solène Roudet.": "Workshop co-facilitated with Solène Roudet.",
+  "Solène Roudet ↗": "Solène Roudet ↗",
+  "Revue · Fresco · Coordination éditoriale et rédaction · octobre 2026": "Magazine · Fresco · Editorial coordination and writing · October 2026",
+  "Coordination éditoriale du deuxième numéro de la revue Perspectives, rédaction de l’éditorial consacré à l’écriture inclusive, ainsi que d’interviews, de brèves et de contributions au dossier.": "Editorial coordination of the second issue of Perspectives, including writing the editorial on inclusive language, interviews, short articles and contributions to the feature section.",
+  "Table ronde · WoBio Reading Circle · Université de Vienne · 24 novembre 2026": "Panel discussion · WoBio Reading Circle · Université de Vienne · November 24, 2026",
+  "Second Nature: Exploring Sex Diversity in Nature": "Second Nature: Exploring Sex Diversity in Nature",
+  "Discussion après la projection du documentaire Second Nature, autour de la diversité sexuelle dans le monde vivant, de la biologie évolutive et du genre, avec P. Baumgartinger, J. Loveland et C. McDonough-Goldstein.": "Panel discussion following a screening of the documentary Second Nature, exploring sex diversity in nature, evolutionary biology and gender, with P. Baumgartinger, J. Loveland and C. McDonough-Goldstein.",
+  "Découvrir le documentaire ↗": "Explore the documentary ↗",
+  "Table ronde · Sorbonne Université, Paris · 12 novembre 2026": "Panel discussion · Sorbonne Université, Paris · November 12, 2026",
+  "Prospectives institutionnelles en sciences cognitives": "Institutional Perspectives for Cognitive Science",
+  "Échanges sur les perspectives institutionnelles et l’avenir des sciences cognitives en France, avec C. Sedogbo, A. Campagne, B. Sayim et J. Sackur, dans le cadre du colloque « Les sciences cognitives en France : héritages, mutations, perspectives ».": "Discussion of institutional perspectives and the future of cognitive science in France, with C. Sedogbo, A. Campagne, B. Sayim and J. Sackur, at the symposium Les sciences cognitives en France : héritages, mutations, perspectives.",
+  "Sorbonne Université ↗": "Sorbonne Université ↗",
+  "Sedogbo, C., Campagne, A., Thébault Guiochon, A., Sayim, B., & Sackur, J. · Les sciences cognitives en France : héritages, mutations, perspectives · Sorbonne Université, Paris (France) · 12 novembre 2026": "Sedogbo, C., Campagne, A., Thébault Guiochon, A., Sayim, B., & Sackur, J. · Les sciences cognitives en France : héritages, mutations, perspectives · Sorbonne Université, Paris (France) · November 12, 2026",
+  "Baumgartinger, P., Loveland, J., McDonough-Goldstein, C., & Thébault Guiochon, A. · Discussion autour du documentaire Second Nature · WoBio Reading Circle · Université de Vienne, Vienne (Autriche) · 24 novembre 2026": "Baumgartinger, P., Loveland, J., McDonough-Goldstein, C., & Thébault Guiochon, A. · Discussion following the documentary Second Nature · WoBio Reading Circle · Université de Vienne, Vienna (Austria) · November 24, 2026"
+});
+
+// ===== Nouvelles descriptions de médiation et responsabilités =====
+Object.assign(dictionary, {
+  "Participation à une table ronde sur l’avenir institutionnel des sciences cognitives en France, en représentant la Fédération française des sciences de la cognition (Fresco), avec C. Sedogbo, A. Campagne, B. Sayim et J. Sackur, lors du colloque « Les sciences cognitives en France : héritages, mutations, perspectives ».": "Panel discussion on the institutional future of cognitive science in France, representing the Fédération française des sciences de la cognition (Fresco), alongside C. Sedogbo, A. Campagne, B. Sayim and J. Sackur, at the symposium « Les sciences cognitives en France : héritages, mutations, perspectives ».",
+  "Atelier d’enquête ludique pour les enfants, pour découvrir le fonctionnement du cerveau, les fonctions cognitives et les pièges de notre esprit. Animation au nom de la Fédération française des sciences de la cognition (Fresco), avec ": "Playful investigation workshop for children exploring how the brain works, cognitive functions and common thinking traps. Delivered on behalf of the Fédération française des sciences de la cognition (Fresco), together with ",
+  "Diane Sam-Mine": "Diane Sam-Mine",
+  ".": ".",
+  "Atelier de découverte des sens et du fonctionnement du cerveau, à travers des expériences sur le goût, l’odorat, la vision et la perception des saveurs. Animé au nom des Petits Débrouillards, avec ": "Hands-on workshop about the senses and how the brain works, using experiments on taste, smell, vision and flavour perception. Delivered on behalf of Les Petits Débrouillards, together with ",
+  "Solène Roudet": "Solène Roudet",
+  "Atelier sensoriel tout public pour comprendre comment le cerveau combine goût, odorat et vision afin de construire notre perception des saveurs. Animé avec ": "Sensory workshop for all ages, exploring how the brain combines taste, smell and vision to shape flavour perception. Co-facilitated with ",
+  "Conférence croisant criminologie, psychologie et séries télévisées. J’ai présenté la partie « La cognition derrière les monstres de série TV », consacrée aux représentations des personnes ayant commis des crimes, à leurs traits psychologiques et aux facteurs de risque, en lien avec la conférence proposée avec Valentin Revillard.": "Talk linking criminology, psychology and television series. My contribution focused on « The cognition behind TV-series monsters », examining portrayals of people who commit crimes, psychological traits and risk factors, as part of a talk with Valentin Revillard.",
+  "Atelier d’enquête criminelle : analyse d’une scène de crime, relevé d’empreintes, audition de suspect·es et découverte des biais cognitifs qui influencent une investigation. Conçu et animé avec ": "Interactive crime investigation workshop: examining a crime scene, collecting fingerprints, questioning suspects and discovering the cognitive biases that can affect an investigation. Designed and facilitated with ",
+  " et ": " and ",
+  "Geoffrey Duran (MCF)": "Geoffrey Duran (MCF)",
+  "Projection suivie d’un échange avec ": "Screening followed by a discussion with ",
+  " sur la représentation des criminel·les au cinéma : personnalité, traits psychologiques, comportements et idées reçues, à partir du film Gone Girl.": " about how people who commit crimes are depicted in films: personality, psychological traits, behaviour and common misconceptions, using Gone Girl as a starting point.",
+  "Jeu d’enquête autour d’une scène de crime : recherche d’indices, relevé d’empreintes, profilage et identification des biais cognitifs pouvant influencer les conclusions. Animé avec ": "Crime-scene investigation game involving clue gathering, fingerprint analysis, profiling and identifying cognitive biases that can influence conclusions. Co-facilitated with ",
+  "Atelier de découverte des sens et du fonctionnement du cerveau, à travers des expériences, des illusions perceptives et des jeux sur les biais cognitifs. Animé avec ": "Workshop exploring the senses and how the brain works through hands-on experiments, perceptual illusions and games about cognitive biases. Co-facilitated with ",
+  "Enquête criminelle mêlant jeu physique et numérique : exploration d’une scène de crime, collecte d’indices, interrogatoire de suspect·es et découverte du raisonnement et des biais cognitifs. Conçue et animée avec ": "Crime investigation combining physical and digital activities: examining a crime scene, gathering clues, questioning suspects and exploring reasoning and cognitive biases. Designed and facilitated with ",
+  "Quiz scientifique interactif, animé avec Lancelot du Lag, pour explorer les enjeux de l’intelligence artificielle et du changement climatique, leurs liens et les questions qu’ils soulèvent.": "Interactive science quiz co-hosted with Lancelot du Lag, exploring artificial intelligence, climate change, the connections between them and the questions they raise.",
+  "Jeu participatif de découverte et de déconstruction des neuromythes, présenté avec d’autres médiateur·ices lors du festival Double·Science.": "Participatory game exploring and debunking common neuromyths, presented alongside other science communicators at the Double·Science festival.",
+  "Coordination éditoriale de la Gazette Pop’Sciences avec d’autres journalistes, et rédaction de plusieurs contenus, dont un reportage.": "Editorial coordination of Gazette Pop’Sciences alongside other journalists, and writing several pieces, including a feature report.",
+  "Atelier tout public sur les fonctions du cerveau et les idées reçues en neurosciences, autour d’un jeu de cartes sur les neuromythes que j’ai conçu.": "Public workshop on brain functions and misconceptions about neuroscience, featuring an original card game about neuromyths that I designed.",
+  "Analyse et vulgarisation de recherches sur les liens entre mathématiques et cerveau, avec deux niveaux de lecture : une explication accessible à tout le monde et un approfondissement scientifique.": "Review and science communication about research on mathematics and the brain, presented at two levels: an accessible explanation for everyone and a more technical scientific discussion.",
+  "Entretien avec ": "Interview with ",
+  " sur ses recherches sur le mensonge et les comportements humains, son parcours et la création de son entreprise.": " about his research on deception and human behaviour, his career and the company he founded.",
+  "Coanimation d’une émission de radio consacrée à la place des femmes dans les sciences avec la promotion 2022 du diplôme universitaire de Médiation scientifique innovante.": "Co-hosting a radio programme about women in science with the 2022 cohort of the university diploma in innovative science communication.",
+  "Présentation des raisons de faire un stage en sciences cognitives, des lieux où chercher et des démarches pour candidater, au nom d’Estigma avec Sophie Martelet-Thomas.": "Talk explaining why, where and how to apply for a cognitive science internship, on behalf of Estigma alongside Sophie Martelet-Thomas.",
+  "Pourquoi certaines personnes s’orientent-elles plus facilement que d’autres ? Une exploration des mécanismes cognitifs de l’orientation, de la mémoire spatiale et des stratégies utilisées pour se repérer.": "Why do some people find their way more easily than others? An overview of the cognitive mechanisms underlying navigation, spatial memory and wayfinding strategies.",
+  "Pourquoi a-t-on parfois l’impression de tomber au moment de l’endormissement ? Une explication des sursauts hypniques et de la transition entre éveil et sommeil.": "Why do we sometimes feel as though we are falling just as we drift off? An explanation of hypnic jerks and the transition from wakefulness to sleep.",
+  "Pourquoi le bâillement est-il contagieux ? Une présentation des hypothèses scientifiques sur les mécanismes cognitifs et sociaux du bâillement, et de ce que les études permettent réellement de conclure.": "Why is yawning contagious? A review of scientific hypotheses about the cognitive and social mechanisms of yawning, and what research actually supports.",
+  "Jeu · Double·Science · mai 2023": "Game · Double·Science · May 2023",
+  "Vice-secrétaire (depuis 2026) · Chargé·e de rédaction des contes (depuis 2022)": "Deputy secretary (since 2026) · Children’s story writer (since 2022)"
+});
+
+// Libellés des liens harmonisés en français / anglais.
+Object.assign(dictionary, {
+  "Voir le programme et les ressources ↗": "View the programme and resources ↗",
+  "Écouter l’émission ↗": "Listen to the radio show ↗",
+  "Écouter le podcast ↗": "Listen to the podcast ↗",
+  "Lire l’article ↗": "Read the article ↗",
+  "Lire la publication ↗": "Read the publication ↗",
+  "Voir l’entretien ↗": "Watch the interview ↗",
+  "Voir la vidéo ↗": "Watch the video ↗",
+  "Découvrir le jeu ↗": "Explore the game ↗",
+  "En savoir plus ↗": "Learn more ↗",
+  "Voir le poster ↗": "View the poster ↗",
+  "Écouter le podcast Cerveau, criminalité et citrouille sur YouTube (nouvel onglet)": "Listen to the Cerveau, criminalité et citrouille podcast on YouTube (new tab)",
+  "Identification de l’entreprise": "Business registration details"
+});
+normalizedDictionary.clear();
+Object.entries(dictionary).forEach(([key,value]) => normalizedDictionary.set(translationKey(key),value));
 const originalNodes = [...document.querySelectorAll("main,header,footer")].flatMap(root=>{const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n,out=[];while(n=walker.nextNode())if(n.nodeValue.trim())out.push([n,n.nodeValue]);return out});
-let english=false;document.querySelector("#lang-toggle")?.addEventListener("click",()=>{english=!english;document.documentElement.lang=english?"en":"fr";originalNodes.forEach(([node,fr])=>{const t=fr.trim();node.nodeValue=english?fr.replace(t,translateText(t)):fr});const b=document.querySelector("#lang-toggle");b.textContent=english?"FR":"EN";b.setAttribute("aria-label",english?"Passer en français":"Switch to English");});
+
+// Les PDF proposés sont les documents originaux en français.
+const pdfLanguageNote = document.createElement('p');
+pdfLanguageNote.className = 'language-source-note';
+pdfLanguageNote.textContent = 'The downloadable reference PDFs are available in French.';
+document.querySelector('#ressources .resource-actions')?.insertAdjacentElement('afterend', pdfLanguageNote);
+
+let english=false;
+try { english=localStorage.getItem('atlas-lang')==='en'; } catch(e) {}
+function applyPortfolioLanguage(){
+ document.documentElement.lang=english?'en':'fr';
+ pdfLanguageNote.hidden = !english;
+ originalNodes.forEach(([node,fr])=>{const t=fr.trim();node.nodeValue=english?fr.replace(t,translateText(t)):fr;});
+ const b=document.querySelector('#lang-toggle');if(b){b.textContent=english?'FR':'EN';b.setAttribute('aria-label',english?'Passer en français':'Switch to English');}
+ document.querySelectorAll('a[href^="ressources/"]').forEach(a=>{const href=a.getAttribute('href').split('?')[0]; a.setAttribute('href',href);});
+ try{localStorage.setItem('atlas-lang',english?'en':'fr');}catch(e){}
+}
+document.querySelector('#lang-toggle')?.addEventListener('click',()=>{english=!english;applyPortfolioLanguage();});
 
 document.querySelectorAll('.nav-drop-trigger').forEach(button => button.addEventListener('click', () => { const parent=button.parentElement;const expanded=parent.classList.toggle('expanded');button.setAttribute('aria-expanded',String(expanded)); }));
 
-const translatedAttrs = [...document.querySelectorAll('[alt],[aria-label],[title],[placeholder],meta[name="description"]')].flatMap(el=>['alt','aria-label','title','placeholder','content'].filter(a=>el.hasAttribute(a) && (a!=='content'||el.matches('meta[name="description"]'))).map(a=>[el,a,el.getAttribute(a)]));
+const translatedAttrs = [...document.querySelectorAll('[alt],[aria-label],[title],[placeholder],meta[name="description"]')].filter(el=>el.id!=='lang-toggle'&&el.id!=='theme-toggle').flatMap(el=>['alt','aria-label','title','placeholder','content'].filter(a=>el.hasAttribute(a) && (a!=='content'||el.matches('meta[name="description"]'))).map(a=>[el,a,el.getAttribute(a)]));
 const attrTranslations = {"Atlas — accueil":"Atlas — home","Navigation principale":"Main navigation","Passer en français":"Switch to French","Portrait d’Atlas":"Portrait of Atlas","Portrait d’Atlas en extérieur":"Outdoor portrait of Atlas","Enregistrement de l’émission radio Les femmes dans la science":"Recording of the Women in Science radio show","Affiche du jeu de piste Cuisine ta science":"Cuisine ta science science trail poster","Animation du jeu de piste Cuisine ta science":"Facilitating the Cuisine ta science activity","Aperçu de la ressource liée":"Preview of the linked resource"};
+Object.assign(attrTranslations, {
+  "Activer le thème sombre": "Enable dark mode",
+  "Activer le thème clair": "Enable light mode",
+  "Changer de thème": "Change colour theme",
+  "Biographie": "Biography",
+  "Filtrer les activités de médiation": "Filter outreach activities",
+  "Réseaux et profils scientifiques": "Social media and academic profiles",
+  "Regarder Cerveau, criminalité et citrouille sur YouTube (nouvel onglet)": "Watch Brain, Crime and Pumpkin on YouTube (new tab)",
+  "Regarder Un parcours atypique sur YouTube (nouvel onglet)": "Watch An Unconventional Path on YouTube (new tab)",
+  "Vidéo Instagram : Allae Studio — Neuromythes": "Instagram video: Allae Studio — Neuromyths",
+  "Vidéo Instagram : présentation d'Estigma, de l'engagement associatif et de mon parcours": "Instagram video: introducing Estigma, my community work and career path",
+  "Écouter SPF30 — Podcast Sciences, Potins et Féminisme": "Listen to SPF30 — Science, Gossip and Feminism podcast",
+  "Animation de Cuisine ta science avec Atlas": "Atlas facilitating Cuisine ta science",
+  "Aperçu de la ressource liée": "Preview of the linked resource",
+  "Couverture de Perspectives, numéro 1": "Cover of Perspectives, issue 1",
+  "Couverture de Perspectives, numéro 2": "Cover of Perspectives, issue 2",
+  "Diapositive de la conférence sur les cellules gliales": "Slide from a talk on glial cells",
+  "Enregistrement de l'émission radio Les femmes dans la science": "Recording of the Women in Science radio show",
+  "Illustration de l'article : Circé avait ses cochons, moi j’ai mes chiffres": "Illustration of the article: Circe Had Her Pigs, I Have My Numbers",
+  "Illustration de l'article : Je suis née femelle, dans un monde qui épuise mes ressources : du corps à la planète, même combat.": "Illustration of the article: Born Female in a World That Depletes My Resources",
+  "Illustration de l'article : Je suis une personne : un slam écoféministe": "Illustration of the article: I Am a Person — An Ecofeminist Slam",
+  "Illustration de l'article : Quand on a grandi avec peu, comment penser l’écologie sans culpabilité ?": "Illustration of the article: Growing Up with Little — Thinking About Ecology Without Guilt",
+  "Logo d'Estigma": "Estigma logo",
+  "Logo de #NousToutes": "#NousToutes logo",
+  "Logo de Cogni'Junior": "Cogni'Junior logo",
+  "Logo de Constellation des Savoirs": "Constellation des Savoirs logo",
+  "Logo de Cortex Mag": "Cortex Mag logo",
+  "Logo de Dema1n": "Dema1n logo",
+  "Logo de l'EAPL": "EAPL logo",
+  "Logo de la Fresco": "Fresco logo",
+  "Logo de la SFdS": "SFdS logo",
+  "Logo du BDE MIASHS": "BDE MIASHS logo",
+  "Logo du Café des Sciences": "Café des Sciences logo",
+  "Miniature de la vidéo : Cerveau, criminalité et citrouille": "Thumbnail: Brain, Crime and Pumpkin video",
+  "Miniature de la vidéo : Un parcours atypique": "Thumbnail: An Unconventional Path video",
+  "Photographie illustrant Criminologie : la science face aux séries TV": "Photograph illustrating Criminology: Science Meets TV Series",
+  "Photographie illustrant Le Goût du Cerveau": "Photograph illustrating A Taste of the Brain",
+  "Photographie illustrant Meurtre à l'Université": "Photograph illustrating Murder at the University",
+  "Photographie illustrant Qui a tué Larry ?": "Photograph illustrating Who Killed Larry?",
+  "Portrait d'Atlas en extérieur": "Outdoor portrait of Atlas",
+  "Visuel : 1,3 kg de machinerie : mais à quoi sert le cerveau ?": "Illustration: 1.3 kg of Machinery — What Is the Brain For?",
+  "Visuel : Cogni-Tips : stage et dossier en sciences cognitives": "Illustration: Cogni-Tips — Internships and Applications in Cognitive Science",
+  "Visuel : Gazette Pop'Sciences": "Illustration: Gazette Pop'Sciences",
+  "Visuel : La « bosse » des maths, on l'entraîne comment ?": "Illustration: Can We Train Our Mathematical Abilities?",
+  "Visuel : Le cerveau dans tous ses sens": "Illustration: The Brain and Its Senses",
+  "Visuel : Mystère à l'Université": "Illustration: Mystery at the University",
+  "Visuel : Projection-débat : Gone Girl": "Illustration: Gone Girl Screening and Discussion",
+  "Visuel : Saveurs et cerveau": "Illustration: Flavours and the Brain",
+  "Visuel : SciQuiz : IA et climat dans tous ses états !": "Illustration: SciQuiz — AI and Climate",
+  "Visuel : Tous ensemble à l'école": "Illustration: All Together at School",
+  "Visuel : à la conquête des pièges de l'esprit": "Illustration: Exploring the Mind’s Pitfalls",
+  "Portfolio d'Atlas Thébault Guiochon — recherche, enseignement, médiation scientifique et engagements.": "Atlas Thébault Guiochon’s portfolio — research, teaching, science communication and community involvement."
+});
 const originalLangToggle = document.querySelector('#lang-toggle');
 originalLangToggle?.addEventListener('click',()=>{translatedAttrs.forEach(([el,a,fr])=>el.setAttribute(a,english?(attrTranslations[fr]||translateText(fr)):fr));document.title=english?'Atlas Thébault Guiochon · Research & science communication':'Atlas Thébault Guiochon · Recherche & médiation scientifique';});
+
+// Appliquer aussi les descriptions d’images et les attributs accessibles
+// si la langue anglaise était déjà mémorisée avant le chargement.
+if (english) translatedAttrs.forEach(([el,a,fr]) => el.setAttribute(a, attrTranslations[fr] || translateText(fr)));
+
+// Langue conservée lors du retour des pages ressources.
+if(english){applyPortfolioLanguage();document.title='Atlas Thébault Guiochon · Research & science communication';}
 
 const themeButton=document.querySelector('#theme-toggle');
 const themeQuery=window.matchMedia('(prefers-color-scheme: dark)');
 const storedTheme=localStorage.getItem('atlas-theme');
 if(storedTheme==='light'||storedTheme==='dark')document.documentElement.dataset.theme=storedTheme;
-function updateThemeButton(){const dark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&themeQuery.matches);if(themeButton){themeButton.textContent=dark?'☀':'☾';themeButton.setAttribute('aria-label',dark?'Activer le thème clair':'Activer le thème sombre');}}
+function updateThemeButton(){const dark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&themeQuery.matches);if(themeButton){themeButton.textContent=dark?'☀':'☾';themeButton.setAttribute('aria-label',dark?(english?'Enable light mode':'Activer le thème clair'):(english?'Enable dark mode':'Activer le thème sombre'));}}
+document.querySelector('#lang-toggle')?.addEventListener('click',updateThemeButton);
 themeButton?.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&themeQuery.matches);const next=dark?'light':'dark';document.documentElement.dataset.theme=next;localStorage.setItem('atlas-theme',next);updateThemeButton();});
 themeQuery.addEventListener?.('change',updateThemeButton);updateThemeButton();
 
