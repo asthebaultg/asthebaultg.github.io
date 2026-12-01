@@ -2825,3 +2825,36 @@ em {
 /* Pied de page : le SIRET reste lisible et non italique, avant les inspirations. */
 .site-footer .footer-professional,
 .site-footer .footer-professional a {font-style:normal !important;}
+
+/* ===== Médiations : espacement et lisibilité des cartes ===== */
+#mediation #mediation-items {
+  column-gap: 24px;
+  row-gap: 26px;
+  align-items: stretch;
+}
+#mediation #mediation-items > .filter-item {
+  min-width: 0;
+  align-self: stretch;
+}
+#mediation #mediation-items > .filter-item > .detail-card {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+}
+#mediation .detail-content {
+  padding: 24px;
+}
+#mediation .detail-content > p {
+  line-height: 1.65;
+  margin: 7px 0 14px;
+}
+#mediation .detail-content > .item-link {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 15px;
+}
+@media (max-width: 700px) {
+  #mediation #mediation-items { row-gap: 20px; }
+  #mediation .detail-content { padding: 21px; }
+}

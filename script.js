@@ -907,6 +907,8 @@ Object.assign(dictionary, {
 
 // Libellés des liens harmonisés en français / anglais.
 Object.assign(dictionary, {
+  "Lire ↗": "Read ↗",
+  "Écouter ↗": "Listen ↗",
   "Voir le programme et les ressources ↗": "View the programme and resources ↗",
   "Écouter l’émission ↗": "Listen to the radio show ↗",
   "Écouter le podcast ↗": "Listen to the podcast ↗",
@@ -928,13 +930,16 @@ const originalNodes = [...document.querySelectorAll("main,header,footer")].flatM
 const pdfLanguageNote = document.createElement('p');
 pdfLanguageNote.className = 'language-source-note';
 pdfLanguageNote.textContent = 'The downloadable reference PDFs are available in French.';
-document.querySelector('#ressources .resource-actions')?.insertAdjacentElement('afterend', pdfLanguageNote);
 
 let english=false;
 try { english=localStorage.getItem('atlas-lang')==='en'; } catch(e) {}
 function applyPortfolioLanguage(){
  document.documentElement.lang=english?'en':'fr';
- pdfLanguageNote.hidden = !english;
+ if (english) {
+  document.querySelector('#ressources .resource-actions')?.insertAdjacentElement('afterend', pdfLanguageNote);
+ } else {
+  pdfLanguageNote.remove();
+ }
  originalNodes.forEach(([node,fr])=>{const t=fr.trim();node.nodeValue=english?fr.replace(t,translateText(t)):fr;});
  const b=document.querySelector('#lang-toggle');if(b){b.textContent=english?'FR':'EN';b.setAttribute('aria-label',english?'Passer en français':'Switch to English');}
  document.querySelectorAll('a[href^="ressources/"]').forEach(a=>{const href=a.getAttribute('href').split('?')[0]; a.setAttribute('href',href);});
