@@ -287,6 +287,7 @@ const dictionary = {
   "Encadrement": "Supervision",
   "Échanges": "Conversations",
   "Associations": "Associations",
+  "Engagements": "Community engagement",
   "Échanges et parcours.": "Conversations and pathways.",
   "Rencontres, entretiens et témoignages autour des études et des sciences.": "Meetings, interviews and stories about education and science.",
   "Encadrement et stages.": "Student supervision.",
@@ -922,6 +923,27 @@ Object.assign(dictionary, {
   "Écouter le podcast Cerveau, criminalité et citrouille sur YouTube (nouvel onglet)": "Listen to the Cerveau, criminalité et citrouille podcast on YouTube (new tab)",
   "Identification de l’entreprise": "Business registration details"
 });
+// Prestations indépendantes
+Object.assign(dictionary, {
+  "Prestations": "Services",
+  "Collaborations professionnelles": "Professional collaborations",
+  "Mes prestations et": "My services and",
+  "interventions.": "engagements.",
+  "Je propose des prestations indépendantes à destination des associations, établissements d’enseignement, institutions et entreprises.": "I offer freelance services for non-profit organisations, educational institutions, public bodies and businesses.",
+  "Médiation scientifique": "Science communication",
+  "Ateliers interactifs, conférences, jeux et vulgarisation scientifique.": "Interactive workshops, talks, games and popular science communication.",
+  "Enseignement et formation": "Teaching and training",
+  "Sciences cognitives, statistiques, programmation et pédagogie.": "Cognitive science, statistics, programming and teaching methods.",
+  "Création de contenus": "Content creation",
+  "Ressources pédagogiques, supports et contenus de vulgarisation scientifique.": "Educational resources, teaching materials and popular science content.",
+  "Expertise scientifique": "Scientific expertise",
+  "Accompagnement méthodologique, statistiques et analyse de données.": "Methodological support, statistics and data analysis.",
+  "Formats et modalités": "Formats and arrangements",
+  "Intervention ponctuelle · Demi-journée · Journée · Projet sur mesure": "One-off session · Half-day · Full day · Tailored project",
+  "Prestations sur devis, avec des tarifs adaptés à la nature du projet et aux moyens de la structure. Des tarifs solidaires peuvent être proposés aux associations.": "Quotes are tailored to the project and the organisation’s resources. Reduced rates may be available for non-profit organisations.",
+  "Demander un devis ↗": "Request a quote ↗"
+});
+
 normalizedDictionary.clear();
 Object.entries(dictionary).forEach(([key,value]) => normalizedDictionary.set(translationKey(key),value));
 const originalNodes = [...document.querySelectorAll("main,header,footer")].flatMap(root=>{const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n,out=[];while(n=walker.nextNode())if(n.nodeValue.trim())out.push([n,n.nodeValue]);return out});
