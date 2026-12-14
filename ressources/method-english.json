@@ -1,0 +1,237 @@
+{
+  "t_one": {
+    "title": "One-sample t-test",
+    "description": "Compare a sample mean with a reference value.",
+    "caution": "Check: Check independence and the distribution of observations (or appropriate robustness)."
+  },
+  "z_mean": {
+    "title": "One-sample z-test for a mean",
+    "description": "Compare a mean with a reference when the population variance is known.",
+    "caution": "Check: Uncommon; a large sample alone does not automatically warrant using z instead of t."
+  },
+  "sign_one": {
+    "title": "Sign test",
+    "description": "Test the direction of deviations from a hypothesised median or between paired observations.",
+    "caution": "Check: This uses only signs; handle zero differences and ties explicitly."
+  },
+  "wilc_one": {
+    "title": "One-sample Wilcoxon signed-rank test",
+    "description": "Test a distribution’s location using signed ranks.",
+    "caution": "Check: Consider the symmetry assumptions for deviations from the reference."
+  },
+  "student": {
+    "title": "Independent-samples Student t-test",
+    "description": "Compare the means of two independent groups.",
+    "caution": "Check: The classical version assumes, among other things, equal variances."
+  },
+  "welch": {
+    "title": "Welch t-test",
+    "description": "Compare two independent means when variances may differ.",
+    "caution": "Check: Usually preferable to assuming equal variances without justification."
+  },
+  "paired": {
+    "title": "Paired-samples t-test",
+    "description": "Compare two dependent measurements or observations from the same participants.",
+    "caution": "Check: Inspect the distribution of within-unit differences."
+  },
+  "mann": {
+    "title": "Mann–Whitney U test (Wilcoxon rank-sum)",
+    "description": "Compare two independent distributions using ranks.",
+    "caution": "Check: It does not necessarily test a difference in medians."
+  },
+  "wilc_pair": {
+    "title": "Paired Wilcoxon signed-rank test",
+    "description": "Compare paired observations using signed ranks.",
+    "caution": "Check: For a location-shift interpretation, the differences should be sufficiently symmetric."
+  },
+  "anova": {
+    "title": "One-way ANOVA",
+    "description": "Compare the means of three or more independent groups.",
+    "caution": "Check: Inspect residuals and equal-variance assumptions; choose suitable post-hoc comparisons."
+  },
+  "welch_anova": {
+    "title": "Welch ANOVA",
+    "description": "Compare several means with unequal variances.",
+    "caution": "Check: Consider Games–Howell post-hoc comparisons where appropriate."
+  },
+  "kruskal": {
+    "title": "Kruskal–Wallis test",
+    "description": "Compare several independent groups using ranks.",
+    "caution": "Check: Use multiplicity-adjusted Dunn comparisons if appropriate."
+  },
+  "rm_anova": {
+    "title": "Repeated-measures ANOVA",
+    "description": "Compare several conditions measured on the same units.",
+    "caution": "Check: Check sphericity, within-subject structure and suitable corrections."
+  },
+  "friedman": {
+    "title": "Friedman test",
+    "description": "Compare several paired conditions using ranks.",
+    "caution": "Check: Requires a blocked design; adjust paired post-hoc tests if needed."
+  },
+  "quade": {
+    "title": "Quade test",
+    "description": "A rank-based alternative to Friedman that weights blocks.",
+    "caution": "Check: Check the assumptions and software implementation."
+  },
+  "page": {
+    "title": "Page trend test",
+    "description": "Test an ordered monotonic trend in paired conditions.",
+    "caution": "Check: Specify the directional ordered hypothesis before analysing the data."
+  },
+  "binomial": {
+    "title": "Exact binomial test",
+    "description": "Compare an observed success proportion with a reference.",
+    "caution": "Check: A success proportion comes from events and trials, not an individual's continuous measure."
+  },
+  "prop_two": {
+    "title": "Two-proportion test",
+    "description": "Compare proportions from two independent groups.",
+    "caution": "Check: Check asymptotic approximations; exact alternatives may be appropriate."
+  },
+  "chi_gof": {
+    "title": "Chi-square goodness-of-fit test",
+    "description": "Compare observed category counts with expected proportions.",
+    "caution": "Check: Check expected counts; use exact or simulation alternatives when required."
+  },
+  "chi_ind": {
+    "title": "Chi-square test of independence / homogeneity",
+    "description": "Test association between two categorical variables in a contingency table.",
+    "caution": "Check: Check expected counts, independence and sparse cells."
+  },
+  "fisher": {
+    "title": "Fisher's exact test",
+    "description": "Test association in a 2×2 contingency table, including small samples.",
+    "caution": "Check: Specify the table and hypothesis; larger tables may require specialised methods."
+  },
+  "mcnemar": {
+    "title": "McNemar test",
+    "description": "Test differences between two paired binary proportions.",
+    "caution": "Check: Only discordant pairs contribute; consider the exact version with small counts."
+  },
+  "cochran": {
+    "title": "Cochran's Q test",
+    "description": "Test binary proportions across three or more paired conditions.",
+    "caution": "Check: The same observational units must be followed across binary conditions."
+  },
+  "bowker": {
+    "title": "Bowker symmetry test",
+    "description": "Test symmetry in a square table of paired multicategory responses.",
+    "caution": "Check: An extension of the paired-table framework beyond binary McNemar."
+  },
+  "pearson": {
+    "title": "Pearson correlation",
+    "description": "Assess the direction and strength of a linear relationship.",
+    "caution": "Check: Inspect scatterplots, influential observations and inferential assumptions."
+  },
+  "spearman": {
+    "title": "Spearman correlation",
+    "description": "Assess a monotonic relationship using ranks.",
+    "caution": "Check: Consider ties, monotonicity and independence."
+  },
+  "kendall": {
+    "title": "Kendall's tau correlation",
+    "description": "Assess ordinal association from concordant and discordant pairs.",
+    "caution": "Check: Kendall tau-b is often useful with many ties or smaller samples."
+  },
+  "pointbiserial": {
+    "title": "Point-biserial correlation",
+    "description": "Relate a quantitative variable to a binary variable.",
+    "caution": "Check: Equivalent to Pearson correlation with an appropriate binary coding."
+  },
+  "linear": {
+    "title": "Linear regression (simple / multiple)",
+    "description": "Model a quantitative response using one or more predictors.",
+    "caution": "Check: Inspect residuals, nonlinearity, multicollinearity and validation."
+  },
+  "logistic": {
+    "title": "Binary logistic regression",
+    "description": "Model the probability of a two-category response.",
+    "caution": "Check: Check complete separation, calibration and discrimination."
+  },
+  "multinomial": {
+    "title": "Multinomial logistic regression",
+    "description": "Model a nominal outcome with three or more categories.",
+    "caution": "Check: Specify the reference category; check sample sizes and diagnostics."
+  },
+  "ordinal_logit": {
+    "title": "Ordinal logistic regression",
+    "description": "Model an ordered categorical outcome.",
+    "caution": "Check: Assess the proportional-odds assumption if using that model."
+  },
+  "poisson": {
+    "title": "Poisson regression",
+    "description": "Model event counts per unit of exposure.",
+    "caution": "Check: Check dispersion, excess zeros and whether an offset is needed."
+  },
+  "negative_binom": {
+    "title": "Negative-binomial regression",
+    "description": "Model counts with overdispersion.",
+    "caution": "Check: Consider sampling processes and excess zeros."
+  },
+  "mixed": {
+    "title": "Linear mixed-effects model",
+    "description": "Account for nested or repeated observations (participants, classes, time points).",
+    "caution": "Check: Specify fixed and random effects, correlation structure and diagnostics."
+  },
+  "gee": {
+    "title": "Generalised estimating equations (GEE)",
+    "description": "Model correlated responses with population-averaged inference.",
+    "caution": "Check: Specify the distribution family and working correlation structure."
+  },
+  "shapiro": {
+    "title": "Shapiro–Wilk test",
+    "description": "Assess evidence against normality.",
+    "caution": "Check: A non-significant result does not prove normality; inspect residuals and Q–Q plots."
+  },
+  "levene": {
+    "title": "Levene test",
+    "description": "Assess equality of spread across groups.",
+    "caution": "Check: Choose the variant deliberately; do not select a model solely by this p-value."
+  },
+  "bartlett": {
+    "title": "Bartlett test",
+    "description": "Assess equality of variances under normality assumptions.",
+    "caution": "Check: Sensitive to non-normality; Levene is often more robust."
+  },
+  "ks": {
+    "title": "Kolmogorov–Smirnov test",
+    "description": "Compare an empirical distribution with a fully specified reference distribution.",
+    "caution": "Check: Take care when reference parameters are estimated from the same sample."
+  },
+  "fvar": {
+    "title": "F test for comparing variances",
+    "description": "Compare two variances under strong normality assumptions.",
+    "caution": "Check: Sensitive to outliers and non-normality."
+  },
+  "permutation": {
+    "title": "Permutation test",
+    "description": "Test a statistic using its distribution under valid permutations.",
+    "caution": "Check: Exchangeability follows from the design; do not freely permute repeated measures."
+  },
+  "bootstrap": {
+    "title": "Bootstrap and confidence intervals",
+    "description": "Estimate uncertainty through resampling.",
+    "caution": "Check: Choose a method appropriate to dependence, sample size and study design."
+  },
+  "dunn": {
+    "title": "Dunn post-hoc comparisons",
+    "description": "Compare groups by ranks following an omnibus analysis.",
+    "caution": "Check: Adjust for multiple comparisons (Holm, BH, etc.)."
+  },
+  "tukey": {
+    "title": "Tukey post-hoc comparisons",
+    "description": "Compare pairs of means while controlling familywise error.",
+    "caution": "Check: Assumes classical ANOVA conditions; use alternatives for unequal variances."
+  },
+  "games": {
+    "title": "Games–Howell post-hoc comparisons",
+    "description": "Compare pairs of means with unequal variances.",
+    "caution": "Check: Check software implementations and appropriate degrees of freedom."
+  },
+  "holm": {
+    "title": "Holm adjustment / false discovery rate (BH)",
+    "description": "Control multiple-testing errors according to the inferential objective.",
+    "caution": "Check: Match the adjustment procedure to the family of hypotheses."
+  }
+}

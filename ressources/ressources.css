@@ -77,3 +77,13 @@
 .resources-card .method-code code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:transparent;padding:0}
 .resources-form.method-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:700px){.resources-form.method-filters{grid-template-columns:1fr}}
+
+/* ===== Shared bilingual navigation for resources ===== */
+.resources-nav{flex-wrap:wrap}
+.resource-lang-toggle{margin-left:auto;border:1px solid var(--purple);border-radius:99px;background:transparent;color:var(--purple);padding:6px 13px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.resource-lang-toggle:hover,.resource-lang-toggle:focus-visible{background:var(--lavender)}
+.translation-note{padding:13px 17px;background:var(--lavender);border-left:3px solid var(--purple);border-radius:10px;color:var(--ink);line-height:1.6}
+.translation-note[hidden]{display:none}
+
+.language-source-note { font-size: .79rem; font-style: italic; opacity: .8; margin: .7rem 0 0; }
+.language-source-note[hidden] { display:none!important; }
