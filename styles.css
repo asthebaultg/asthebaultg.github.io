@@ -2859,23 +2859,18 @@ em {
   #mediation .detail-content { padding: 21px; }
 }
 
-/* Prestations : paragraphes sur toute la largeur disponible. */
-#prestations .section-heading > div > p,
-#prestations .section-intro {
-  max-width: none;
-  overflow-wrap: normal;
-  word-break: normal;
-  hyphens: none;
-  text-wrap: pretty;
+
+/* ===== Ressource : Datasaurus Dozen ===== */
+.resource-card-datasaurus {
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:minmax(230px, 42%) 1fr;
+  align-items:center;
+  gap:24px;
 }
-
-/* Identification professionnelle dans la section Prestations */
-#prestations .prestations-identification { margin: 14px 0 0; font-size: .78rem; color: var(--muted); font-style: normal; }
-#prestations .prestations-identification a { color: inherit; text-decoration: none; }
-#prestations .prestations-identification a:hover, #prestations .prestations-identification a:focus-visible { text-decoration: underline; }
-
-/* Fonds par thématique, sans déplacement des sections */
-.theme-group { background: transparent; }
-.theme-group--tint { background: #f7f4fc; }
-:root[data-theme="dark"] .theme-group--tint { background: #211e2b; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme-group--tint { background: #211e2b; } }
+.datasaurus-preview { display:block; min-width:0; border-radius:16px; overflow:hidden; background:#f7f4fc; }
+.datasaurus-preview img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain; }
+.datasaurus-text { min-width:0; display:flex; flex-direction:column; gap:12px; align-items:flex-start; }
+.datasaurus-text .resource-link { margin-top:4px; }
+.resource-card .datasaurus-credit { margin-top:8px; margin-bottom:0; font-size:.72rem; color:var(--muted); line-height:1.55; }
+@media (max-width:700px) { .resource-card-datasaurus { grid-template-columns:1fr; gap:16px; } }

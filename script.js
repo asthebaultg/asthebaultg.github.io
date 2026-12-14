@@ -287,7 +287,6 @@ const dictionary = {
   "Encadrement": "Supervision",
   "Échanges": "Conversations",
   "Associations": "Associations",
-  "Engagements": "Community engagement",
   "Échanges et parcours.": "Conversations and pathways.",
   "Rencontres, entretiens et témoignages autour des études et des sciences.": "Meetings, interviews and stories about education and science.",
   "Encadrement et stages.": "Student supervision.",
@@ -923,27 +922,14 @@ Object.assign(dictionary, {
   "Écouter le podcast Cerveau, criminalité et citrouille sur YouTube (nouvel onglet)": "Listen to the Cerveau, criminalité et citrouille podcast on YouTube (new tab)",
   "Identification de l’entreprise": "Business registration details"
 });
-// Prestations indépendantes
+// ===== Datasaurus Dozen : ressource externe partagée =====
 Object.assign(dictionary, {
-  "Prestations": "Services",
-  "Collaborations professionnelles": "Professional collaborations",
-  "Mes prestations et": "My services and",
-  "interventions.": "engagements.",
-  "Je propose des prestations indépendantes à destination des associations, établissements d’enseignement, institutions et entreprises.": "I offer freelance services for non-profit organisations, educational institutions, public bodies and businesses.",
-  "Médiation scientifique": "Science communication",
-  "Ateliers interactifs, conférences, jeux et vulgarisation scientifique.": "Interactive workshops, talks, games and popular science communication.",
-  "Enseignement et formation": "Teaching and training",
-  "Sciences cognitives, statistiques, programmation et pédagogie.": "Cognitive science, statistics, programming and teaching methods.",
-  "Création de contenus": "Content creation",
-  "Ressources pédagogiques, supports et contenus de vulgarisation scientifique.": "Educational resources, teaching materials and popular science content.",
-  "Expertise scientifique": "Scientific expertise",
-  "Accompagnement méthodologique, statistiques et analyse de données.": "Methodological support, statistics and data analysis.",
-  "Formats et modalités": "Formats and arrangements",
-  "Intervention ponctuelle · Demi-journée · Journée · Projet sur mesure": "One-off session · Half-day · Full day · Tailored project",
-  "Prestations sur devis, avec des tarifs adaptés à la nature du projet et aux moyens de la structure. Des tarifs solidaires peuvent être proposés aux associations.": "Quotes are tailored to the project and the organisation’s resources. Reduced rates may be available for non-profit organisations.",
-  "Demander un devis ↗": "Request a quote ↗"
+  "Ressource externe · Visualisation des données": "External resource · Data visualisation",
+  "À découvrir : le Datasaurus Dozen 🦖": "Worth exploring: the Datasaurus Dozen 🦖",
+  "Une animation que je partage pour illustrer l’importance de visualiser ses données : des nuages de points très différents peuvent avoir des statistiques descriptives presque identiques.": "An animation I’m sharing to illustrate why data visualisation matters: very different scatterplots can have almost identical summary statistics.",
+  "Découvrir l’animation ↗": "Explore the animation ↗",
+  "Animation : Jake Thompson · Jeux de données : Justin Matejka et George Fitzmaurice, à partir du Datasaurus d’Alberto Cairo": "Animation: Jake Thompson · Datasets: Justin Matejka and George Fitzmaurice, based on Alberto Cairo’s Datasaurus"
 });
-
 normalizedDictionary.clear();
 Object.entries(dictionary).forEach(([key,value]) => normalizedDictionary.set(translationKey(key),value));
 const originalNodes = [...document.querySelectorAll("main,header,footer")].flatMap(root=>{const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n,out=[];while(n=walker.nextNode())if(n.nodeValue.trim())out.push([n,n.nodeValue]);return out});
@@ -987,6 +973,8 @@ Object.assign(attrTranslations, {
   "Écouter SPF30 — Podcast Sciences, Potins et Féminisme": "Listen to SPF30 — Science, Gossip and Feminism podcast",
   "Animation de Cuisine ta science avec Atlas": "Atlas facilitating Cuisine ta science",
   "Aperçu de la ressource liée": "Preview of the linked resource",
+  "Voir l’animation du Datasaurus Dozen sur le site de Jake Thompson": "View the Datasaurus Dozen animation on Jake Thompson’s website",
+  "Animation de nuages de points prenant la forme d’un dinosaure, puis de figures variées": "Animated scatterplots showing a dinosaur followed by a variety of shapes",
   "Couverture de Perspectives, numéro 1": "Cover of Perspectives, issue 1",
   "Couverture de Perspectives, numéro 2": "Cover of Perspectives, issue 2",
   "Diapositive de la conférence sur les cellules gliales": "Slide from a talk on glial cells",
